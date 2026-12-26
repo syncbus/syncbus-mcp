@@ -94,3 +94,11 @@ Add `syncbus-mcp` to your MCP client configuration (`claude_desktop_config.json`
 - **SHA-256 verification**: Every file transfer is verified end-to-end with SHA-256.
 
 Learn more at **[syncbus.net/how-it-works](https://syncbus.net/how-it-works)** and **[syncbus.net/privacy](https://syncbus.net/privacy)**.
+
+---
+
+## Listed on Glama
+
+[![syncbus/syncbus-mcp MCP server](https://glama.ai/mcp/servers/syncbus/syncbus-mcp/badges/score.svg)](https://glama.ai/mcp/servers/syncbus/syncbus-mcp)
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/syncbus/syncbus-mcp).
