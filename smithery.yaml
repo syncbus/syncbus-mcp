@@ -1,0 +1,25 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      deviceName:
+        type: string
+        description: Display name shown on other SyncBus devices
+      downloadDir:
+        type: string
+        description: Default directory for accepted incoming files
+      signalingUrl:
+        type: string
+        default: wss://ws.syncbus.net
+        description: SyncBus signaling WebSocket URL
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "syncbus-mcp"],
+      env: {
+        ...(config.deviceName ? { SYNCBUS_DEVICE_NAME: config.deviceName } : {}),
+        ...(config.downloadDir ? { SYNCBUS_DOWNLOAD_DIR: config.downloadDir } : {}),
+        ...(config.signalingUrl ? { SYNCBUS_SIGNALING_URL: config.signalingUrl } : {})
+      }
+    })

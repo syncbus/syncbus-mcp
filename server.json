@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.syncbus/syncbus-mcp",
+  "description": "Send files, links, text, and clipboard between AI agents and phones over E2EE WebRTC P2P.",
+  "websiteUrl": "https://syncbus.net/mcp",
+  "repository": {
+    "url": "https://github.com/syncbus/syncbus-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "syncbus-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SYNCBUS_DEVICE_NAME",
+          "description": "Display name shown to nearby and paired SyncBus devices",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "SYNCBUS_DOWNLOAD_DIR",
+          "description": "Default local directory where accepted files are saved",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "SYNCBUS_SIGNALING_URL",
+          "description": "Custom SyncBus signaling WebSocket URL (defaults to wss://ws.syncbus.net)",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
