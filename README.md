@@ -102,3 +102,5 @@ Learn more at **[syncbus.net/how-it-works](https://syncbus.net/how-it-works)** a
 [![syncbus/syncbus-mcp MCP server](https://glama.ai/mcp/servers/syncbus/syncbus-mcp/badges/score.svg)](https://glama.ai/mcp/servers/syncbus/syncbus-mcp)
 
 This server is listed on [Glama](https://glama.ai/mcp/servers/syncbus/syncbus-mcp).
+
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/syncbus/syncbus-mcp)
